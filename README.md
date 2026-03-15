@@ -4,7 +4,7 @@ An AI-powered multilingual translation web application built using **Meta's NLLB
 This application allows users to translate text between multiple languages through a simple and interactive web interface.
 
 ---
-
+App link : https://ai-universal-translator-ppc9pzvtgweajxazrdyjyy.streamlit.app/
 ## 🚀 Features
 
 * 🌐 **Multilingual Translation** – Supports translation across many global languages
