@@ -27,7 +27,7 @@ with col2:
 
 if st.button("Translate"):
 
-    if text and source_lang != target_lang:
+    if text.strip() and source_lang != target_lang:
 
         result = translate_text(
             text,
